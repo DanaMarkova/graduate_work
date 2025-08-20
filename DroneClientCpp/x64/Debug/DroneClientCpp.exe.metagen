@@ -1,0 +1,241 @@
+  DroneClientCpp.FormMain.resources - Embedded, ContainedInManifestFile, 
+ImageRuntimeVersion: v4.0.30319
+Assembly DroneClientCpp, Version=0.0.*, Culture=Инвариантный язык (Инвариантная страна): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a: 
+	hash=None, flags=None
+Assembly System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Net, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a: 
+	hash=None, flags=None
+Assembly Microsoft.VisualC.STLCLR, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a: 
+	hash=None, flags=None
+Assembly System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a: 
+	hash=None, flags=None
+Struct DroneData.DataHead: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Fields:
+    Int32 Size IsLong : Public
+    DroneData.DataMode Mode : Public
+    DroneData.DataType Type : Public
+    UInt32 Time IsLong : Public
+    Int32 StrLen IsConst : Public, Static
+Struct DroneData.XYZ: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Fields:
+    Single X : Public
+    Single Y : Public
+    Single Z : Public
+Struct DroneData.DataAcc: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Fields:
+    DroneData.DataHead Head : Public
+    DroneData.XYZ Acc : Public
+    UInt32 Time IsLong : Public
+    Int32 StrLen IsConst : Public, Static
+Struct DroneData.DataGyr: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Fields:
+    DroneData.DataHead Head : Public
+    DroneData.XYZ Gyr : Public
+    UInt32 Time IsLong : Public
+    Int32 StrLen IsConst : Public, Static
+Struct DroneData.DataMag: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Fields:
+    DroneData.DataHead Head : Public
+    DroneData.XYZ Mag : Public
+    UInt32 Time IsLong : Public
+    Int32 StrLen IsConst : Public, Static
+Struct DroneData.DataRange: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Fields:
+    DroneData.DataHead Head : Public
+    Single LiDAR : Public
+    UInt32 Time IsLong : Public
+    Int32 StrLen IsConst : Public, Static
+Struct DroneData.DataLocal: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Fields:
+    DroneData.DataHead Head : Public
+    DroneData.XYZ Local : Public
+    UInt32 Time IsLong : Public
+    Int32 StrLen IsConst : Public, Static
+Struct DroneData.DataBar: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Fields:
+    DroneData.DataHead Head : Public
+    Single Pressure : Public
+    UInt32 Time IsLong : Public
+    Int32 StrLen IsConst : Public, Static
+Struct DroneData.DataMotor4: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Fields:
+    DroneData.DataHead Head : Public
+    Single UL : Public
+    Single UR : Public
+    Single DL : Public
+    Single DR : Public
+    Int32 StrLen IsConst : Public, Static
+Struct DroneData.DataMotor6: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Fields:
+    DroneData.DataHead Head : Public
+    Single UL : Public
+    Single UR : Public
+    Single LL : Public
+    Single RR : Public
+    Single DL : Public
+    Single DR : Public
+    Int32 StrLen IsConst : Public, Static
+Class Joypad: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    UInt16[] Channels 'get ' : 
+  Events:
+    TickHandler TickEvent: SpecialName
+  Methods:
+    add_TickEvent(TickHandler): PrivateScope, Public, HideBySig, SpecialName
+    remove_TickEvent(TickHandler): PrivateScope, Public, HideBySig, SpecialName
+    Start(String, Int32): PrivateScope, Public, HideBySig
+    Stop(): PrivateScope, Public, HideBySig
+    get_Channels(): PrivateScope, Public, HideBySig, SpecialName
+Class Joypad+TickHandler: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(UInt16[]): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(UInt16[], AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class DroneSimulator.NetClient: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    Connect(String, Int32, ClientCallback, ClientCallback): PrivateScope, Public, HideBySig
+    Close(): PrivateScope, Public, HideBySig
+    Send(Byte[]): PrivateScope, Public, HideBySig
+Class DroneSimulator.NetClient+ConnectData: AutoLayout, AnsiClass, Class, NestedPublic, BeforeFieldInit
+    Void .ctor(Boolean, System.Net.Sockets.Socket): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Boolean Connect : Public
+    System.Net.Sockets.Socket Server : Public
+Class DroneSimulator.NetClient+ReceiveData: AutoLayout, AnsiClass, Class, NestedPublic, BeforeFieldInit
+    Void .ctor(Byte[], Int32, System.Net.Sockets.Socket): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Byte[] Buffer : Public
+    Int32 Size : Public
+    System.Net.Sockets.Socket Server : Public
+Class DroneSimulator.NetClient+ClientCallback: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(Object, AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Struct DroneSimulator.NetClient+ClientState: AutoLayout, AnsiClass, Class, NestedPublic, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    ClientState Error = 0 : Public, Static, Literal, HasDefault
+    ClientState Connected = 1 : Public, Static, Literal, HasDefault
+    ClientState Stop = 2 : Public, Static, Literal, HasDefault
+Class DroneClient.Drone: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Single AccX : Public
+    Single AccY : Public
+    Single AccZ : Public
+    Single GyrX : Public
+    Single GyrY : Public
+    Single GyrZ : Public
+    Single Bar : Public
+    Single PosX : Public
+    Single PosY : Public
+    Single LaserRange : Public
+    UInt32 TimeAcc : Public
+    UInt32 TimeGyr : Public
+    UInt32 prevTimeGyr : Public
+    Single dtGyr : Public
+    Single posXcalc : Public
+    Single posYcalc : Public
+    Single inX : Public
+    Single inY : Public
+    Single inZ : Public
+    Single MotorUL : Public
+    Single MotorUR : Public
+    Single MotorDL : Public
+    Single MotorDR : Public
+    Single pitch : Public
+    Single roll : Public
+    Single yaw : Public
+    Single tilt : Public
+    Single TrueRange : Public
+    Single desPitch : Public
+    Single desRoll : Public
+    Single desYaw : Public
+    Single barHeight : Public
+    UInt32 TimeRange : Public
+    Single dtRange : Public
+    Boolean altHold : Public
+    Single altRef : Public
+    Single inHeight : Public
+    Joypad joy : Public
+  Methods:
+    GetBytes(Object): PrivateScope, Public, Static, HideBySig
+    FromBytes(Byte[], Type): PrivateScope, Public, Static, HideBySig
+    DataStream(Byte[], Int32): PrivateScope, Public, HideBySig
+    SendRequest(): PrivateScope, Public, HideBySig
+    calcPosition(): PrivateScope, Public, HideBySig
+    calcHeight(): PrivateScope, Public, HideBySig
+    updateData(): PrivateScope, Public, HideBySig
+    StartUpdateLoop(): PrivateScope, Public, HideBySig
+    StopUpdateLoop(): PrivateScope, Public, HideBySig
+    StartSendLoop(NetClient): PrivateScope, Public, HideBySig
+    StopSendLoop(): PrivateScope, Public, HideBySig
+Struct DroneData.DataMode: AutoLayout, AnsiClass, Class, Public, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    UInt16 value__ : Public, SpecialName, RTSpecialName
+    DroneData.DataMode None = 0 : Public, Static, Literal, HasDefault
+    DroneData.DataMode Response = 1 : Public, Static, Literal, HasDefault
+    DroneData.DataMode Request = 2 : Public, Static, Literal, HasDefault
+Struct DroneData.DataType: AutoLayout, AnsiClass, Class, Public, Sealed, BeforeFieldInit
+  :System.Enum
+  Fields:
+    UInt16 value__ : Public, SpecialName, RTSpecialName
+    DroneData.DataType None = 0 : Public, Static, Literal, HasDefault
+    DroneData.DataType Head = 1 : Public, Static, Literal, HasDefault
+    DroneData.DataType DataAcc = 1001 : Public, Static, Literal, HasDefault
+    DroneData.DataType DataGyr = 1002 : Public, Static, Literal, HasDefault
+    DroneData.DataType DataMag = 1003 : Public, Static, Literal, HasDefault
+    DroneData.DataType DataRange = 1004 : Public, Static, Literal, HasDefault
+    DroneData.DataType DataLocal = 1005 : Public, Static, Literal, HasDefault
+    DroneData.DataType DataBar = 1006 : Public, Static, Literal, HasDefault
+    DroneData.DataType DataMotor4 = 2001 : Public, Static, Literal, HasDefault
+    DroneData.DataType DataMotor6 = 2002 : Public, Static, Literal, HasDefault
+Class WsServer: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Single x : Public
+    Single y : Public
+    System.Threading.Thread _txThread : Public
+    Boolean _runTx : Public
+  Properties:
+    Boolean IsConnected 'get ' : 
+  Methods:
+    Connect(String): PrivateScope, Public, HideBySig
+    Disconnect(): PrivateScope, Public, HideBySig
+    SendString(String): PrivateScope, Public, HideBySig
+    get_IsConnected(): PrivateScope, Public, HideBySig, SpecialName
+    SendTelemetry(Drone IsConst): PrivateScope, Public, HideBySig
+    TxLoop(Object): PrivateScope, Public, HideBySig
+Class DroneClientCpp.FormMain: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName

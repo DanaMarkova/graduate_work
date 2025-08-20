@@ -1,0 +1,8 @@
+﻿  Drone.cpp
+D:\stdy\diplom\MarkovaDK_VKR\DroneClientCpp\Drone.cpp(96,34): warning C4244: инициализация: преобразование "unsigned int" в "float", возможна потеря данных
+D:\stdy\diplom\MarkovaDK_VKR\DroneClientCpp\Drone.cpp(497,25): warning C4244: =: преобразование "unsigned int" в "float", возможна потеря данных
+  FormMain.cpp
+  Orientation.cpp
+  Создание кода...
+  BarometricFilter.obj : обнаружен модуль MSIL; для MSIL последовательная компоновка отключена; выполняется полная компоновка
+  DroneClientCpp.vcxproj -> D:\stdy\diplom\MarkovaDK_VKR\DroneClientCpp\x64\Debug\DroneClientCpp.exe

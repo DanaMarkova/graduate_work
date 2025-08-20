@@ -1,0 +1,9 @@
+D:\Works\GIT\SKB reps\Simulator\DroneClientCpp\DroneClientCpp\x64\Debug\DroneClientCpp.vcxproj.AssemblyReference.cache
+D:\Works\GIT\SKB reps\Simulator\DroneClientCpp\DroneClientCpp\x64\Debug\DroneClientCpp.FormMain.resources
+D:\Works\GIT\SKB reps\Simulator\DroneClientCpp\DroneClientCpp\x64\Debug\DroneClientCpp.vcxproj.GenerateResource.cache
+D:\Works\GIT\SKB reps\DanaSimulator\Simulator\DroneClientCpp\DroneClientCpp\x64\Debug\DroneClientCpp.vcxproj.AssemblyReference.cache
+D:\Works\GIT\SKB reps\DanaSimulator\Simulator\DroneClientCpp\DroneClientCpp\x64\Debug\DroneClientCpp.FormMain.resources
+D:\Works\GIT\SKB reps\DanaSimulator\Simulator\DroneClientCpp\DroneClientCpp\x64\Debug\DroneClientCpp.vcxproj.GenerateResource.cache
+D:\stdy\diplom\MarkovaDK_VKR\DroneClientCpp\DroneClientCpp\x64\Debug\DroneClientCpp.vcxproj.AssemblyReference.cache
+D:\stdy\diplom\MarkovaDK_VKR\DroneClientCpp\DroneClientCpp\x64\Debug\DroneClientCpp.FormMain.resources
+D:\stdy\diplom\MarkovaDK_VKR\DroneClientCpp\DroneClientCpp\x64\Debug\DroneClientCpp.vcxproj.GenerateResource.cache

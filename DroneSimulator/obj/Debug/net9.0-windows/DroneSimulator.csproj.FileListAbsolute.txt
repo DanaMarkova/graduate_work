@@ -1,0 +1,16 @@
+D:\stdy\diplom\MarkovaDK_VKR\DroneSimulator\bin\Debug\net9.0-windows\DroneSimulator.exe
+D:\stdy\diplom\MarkovaDK_VKR\DroneSimulator\bin\Debug\net9.0-windows\DroneSimulator.deps.json
+D:\stdy\diplom\MarkovaDK_VKR\DroneSimulator\bin\Debug\net9.0-windows\DroneSimulator.runtimeconfig.json
+D:\stdy\diplom\MarkovaDK_VKR\DroneSimulator\bin\Debug\net9.0-windows\DroneSimulator.dll
+D:\stdy\diplom\MarkovaDK_VKR\DroneSimulator\bin\Debug\net9.0-windows\DroneSimulator.pdb
+D:\stdy\diplom\MarkovaDK_VKR\DroneSimulator\obj\Debug\net9.0-windows\DroneSimulator.Form_Main.resources
+D:\stdy\diplom\MarkovaDK_VKR\DroneSimulator\obj\Debug\net9.0-windows\DroneSimulator.csproj.GenerateResource.cache
+D:\stdy\diplom\MarkovaDK_VKR\DroneSimulator\obj\Debug\net9.0-windows\DroneSimulator.GeneratedMSBuildEditorConfig.editorconfig
+D:\stdy\diplom\MarkovaDK_VKR\DroneSimulator\obj\Debug\net9.0-windows\DroneSimulator.AssemblyInfoInputs.cache
+D:\stdy\diplom\MarkovaDK_VKR\DroneSimulator\obj\Debug\net9.0-windows\DroneSimulator.AssemblyInfo.cs
+D:\stdy\diplom\MarkovaDK_VKR\DroneSimulator\obj\Debug\net9.0-windows\DroneSimulator.csproj.CoreCompileInputs.cache
+D:\stdy\diplom\MarkovaDK_VKR\DroneSimulator\obj\Debug\net9.0-windows\DroneSimulator.dll
+D:\stdy\diplom\MarkovaDK_VKR\DroneSimulator\obj\Debug\net9.0-windows\refint\DroneSimulator.dll
+D:\stdy\diplom\MarkovaDK_VKR\DroneSimulator\obj\Debug\net9.0-windows\DroneSimulator.pdb
+D:\stdy\diplom\MarkovaDK_VKR\DroneSimulator\obj\Debug\net9.0-windows\DroneSimulator.genruntimeconfig.cache
+D:\stdy\diplom\MarkovaDK_VKR\DroneSimulator\obj\Debug\net9.0-windows\ref\DroneSimulator.dll
